@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**matheusviana14/matheusviana14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/banner.png" alt="Hello, World! matheusviana14" width="100%" />
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hi there! 👋
+
+I'm Matheus, a Systems Analysis and Development student at Unifacens.
+
+- 🌱 Building my first projects and testing what I learn
+- 💻 Exploring web development and software testing
+- 🇧🇷 Brazil
+
+---
+
+## 🛠️ Stack
+
+<img src="https://skillicons.dev/icons?i=js,ts,java&theme=dark" alt="JavaScript, TypeScript and Java" />
+
+---
+
+## 🎓 Education
+
+- Systems Analysis and Development, Unifacens
+
+---
+
+## 📊 GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=matheusviana14&show_icons=true&hide_border=true&bg_color=2f4a32&title_color=f7efdf&text_color=f7efdf&icon_color=f7efdf" alt="GitHub stats" />
+
+</div>
