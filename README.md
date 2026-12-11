@@ -4,7 +4,7 @@
 
 </div>
 
-## <img src="./assets/icons/emoji-smile.svg" width="26" height="26" alt="" /> Hi there!
+## Hi there!
 
 I'm Matheus, a Systems Analysis and Development student.
 
