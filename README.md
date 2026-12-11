@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Hello, World! matheusviana14" width="100%" />
+<img src="./banner.png" alt="Hello, World! matheusviana14" width="100%" />
 
 </div>
 
 ## Hi there!
 
-I'm Matheus, a Systems Analysis and Development student at Unifacens.
+I'm Matheus, a Systems Analysis and Development student.
 
 - Building my first projects and testing what I learn
 - Exploring web development and software testing
