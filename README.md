@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Hello, World! matheusviana14" width="100%" />
+<img src="./banner.png" alt="Hello, World! matheusviana14" width="100%" />
 
 </div>
 
