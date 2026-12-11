@@ -4,13 +4,12 @@
 
 </div>
 
-## Hi there! 👋
+## Hi there!
 
-I'm Matheus, a Systems Analysis and Development student at Unifacens.
+I'm Matheus, a Systems Analysis and Development student.
 
-- 🌱 Building my first projects and testing what I learn
-- 💻 Exploring web development and software testing
-- 🇧🇷 Brazil
+- Building my first projects and testing what I learn
+- Exploring web development and software testing
 
 ---
 
