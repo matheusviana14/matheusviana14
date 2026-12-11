@@ -25,10 +25,4 @@ I'm Matheus, a Systems Analysis and Development student.
 
 ---
 
-## 📊 GitHub
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=matheusviana14&show_icons=true&hide_border=true&bg_color=2f4a32&title_color=f7efdf&text_color=f7efdf&icon_color=f7efdf" alt="GitHub stats" />
-
-</div>
